@@ -1,9 +1,8 @@
-<div align="center">
+<p align="center">
 WarCoffee@archlinux ~ $ whoami
 
 I use Arch, btw. 🐧
-
-<pre> /\ WarCoffee@arch / \ --------------------- / \ Name : Pavlo (Gloomy) / \ Location : Waterford, Ireland / ,, \ OS : Arch Linux + Windows / | | \ Laptop : MSI Cyborg 15 /_-'' ''-_\ Boot : rEFInd Langs : English, Русский Hobbies : Linux, Cybersecurity, Game Localization </pre> </div>
+</p>
 🛠️ What I do
 🌐 Russian localizations (русификаторы) for games, translation and text patching
 🐧 Linux: Arch Linux daily driver, dual-boot, bootloader tweaking
