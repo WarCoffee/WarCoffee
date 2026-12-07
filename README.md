@@ -3,4 +3,4 @@ Project	Description
 🇷🇺 Heaven's Gate RU Patch	Russian localization patch (EN / RU README)
 🧪 Home Lab	Notes on my local cybersecurity lab
 ⚙️ Arch setup	My Arch Linux + rEFInd + Windows dual-boot notes
-</div> <h2 align="center">🎯 Goals</h2> <div align="center"> <pre> $ sudo pacman -S skills -> RHEL / Fedora -> Ansible -> RHCSA -> Arch -> Life </pre> </div> <h2 align="center">📫 Contact</h2> <p align="center">GitHub: <a href="https://github.com/WarCoffee">@WarCoffee</a></p> <p align="center">Email: gloomymozart@gmail.com</p>
+</div> <h2 align="center">🎯 Goals</h2> <div align="center"> <pre> $ sudo pacman -S skills -> RHEL / Fedora -> Ansible -> RHCSA -> Arch -> Life </pre> </div> <h2 align="center">📫 Contact</h2> <p align="center">GitHub: <a href="https://github.com/WarCoffee">@WarCoffee</a><p align="center">Linkedin: <a href"www.linkedin.com/in/pavlo-azarov-980ab4454">linkedin</a></p> <p align="center">Email: gloomymozart@gmail.com</p>
