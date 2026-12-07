@@ -1,26 +1,6 @@
-<p align="center">
-WarCoffee@archlinux ~ $ whoami
-
-I use Arch, btw. 🐧
-</p>
-🛠️ What I do
-🌐 Russian localizations (русификаторы) for games, translation and text patching
-🐧 Linux: Arch Linux daily driver, dual-boot, bootloader tweaking
-🔐 Cybersecurity: home lab of 3 PCs where I practise legally on my own machines
-🎓 Applying to college for IT
-📦 Projects
+<h1 align="center">WarCoffee@archlinux ~ $ whoami</h1><div align="center"> <p align="center"><i>I use Arch, btw. 🐧</i></p> <div align="center"> <pre> /\ WarCoffee@arch / \ --------------------- / \ Name : Pavlo (Gloomy) / \ Location : Waterford, Ireland / ,, \ OS : Arch Linux + Windows / | | \ Laptop : MSI Cyborg 15 /_-'' ''-_\ Boot : rEFInd Langs : English, Русский Hobbies : Linux, Cybersecurity, Game Localization </pre> </div> <h2 align="center">🛠️ What I do</h2><pre> /\ WarCoffee@arch / \ --------------------- / \ Name : Pavlo (Gloomy) / \ Location : Waterford, Ireland / ,, \ OS : Arch Linux + Windows / | | \ Laptop : MSI Cyborg 15 /_-'' ''-_\ Boot : rEFInd Langs : English, Русский Hobbies : Linux, Cybersecurity, Game Localization </pre> <p align="center">🌐 <b>Russian localizations (русификаторы)</b> for games, translation and text patching</p> <p align="center">🐧 <b>Linux</b>: Arch Linux daily driver, dual-boot, bootloader tweaking</p> <p align="center">🔐 <b>Cybersecurity</b>: home lab of 3 PCs where I practise legally on my own machines</p> <p align="center">🎓 Applying to college for IT</p></div> <h2 align="center">📦 Projects</h2> <div align="center">
 Project	Description
 🇷🇺 Heaven's Gate RU Patch	Russian localization patch (EN / RU README)
 🧪 Home Lab	Notes on my local cybersecurity lab
 ⚙️ Arch setup	My Arch Linux + rEFInd + Windows dual-boot notes
-🎯 Goals
-bash
-$ sudo pacman -S skills
-  -> RHEL / Fedora
-  -> Ansible
-  -> RHCSA
-  -> Arch
-  -> Life
-📫 Contact
-GitHub: @WarCoffee
-Email: gloomymozart@gmail.com
+</div> <h2 align="center">🎯 Goals</h2> <div align="center"> <pre> $ sudo pacman -S skills -> RHEL / Fedora -> Ansible -> RHCSA -> Arch -> Life </pre> </div> <h2 align="center">📫 Contact</h2> <p align="center">GitHub: <a href="https://github.com/WarCoffee">@WarCoffee</a></p> <p align="center">Email: gloomymozart@gmail.com</p>
